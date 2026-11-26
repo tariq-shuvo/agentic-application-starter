@@ -1,0 +1,15 @@
+site_name: Application Documentation
+site_description: Developer and User Documentation
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - User Guide:
+      - Getting Started: user-guide/getting-started.md
+      - Workflows & FAQ: user-guide/workflows.md
+  - Developer Guide:
+      - Architecture & Patterns: dev-guide/architecture.md
+      - Setup, Testing & Deployment: dev-guide/deployment.md
+
+strict: true

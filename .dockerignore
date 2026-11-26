@@ -1,0 +1,18 @@
+# Version control and local environment files
+.git
+.github
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+site/
